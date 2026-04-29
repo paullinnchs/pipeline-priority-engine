@@ -1,0 +1,34 @@
+[
+  {
+    "opportunity": "Acme Corp Expansion",
+    "deal_size": 85000,
+    "stage": "Proposal",
+    "days_since_activity": 3,
+    "risk_level": "medium",
+    "next_step_defined": true
+  },
+  {
+    "opportunity": "Northstar Renewal Rescue",
+    "deal_size": 48000,
+    "stage": "Negotiation",
+    "days_since_activity": 12,
+    "risk_level": "high",
+    "next_step_defined": false
+  },
+  {
+    "opportunity": "BlueWave Analytics Add-On",
+    "deal_size": 36000,
+    "stage": "Discovery",
+    "days_since_activity": 2,
+    "risk_level": "low",
+    "next_step_defined": true
+  },
+  {
+    "opportunity": "HorizonAI Enterprise Upgrade",
+    "deal_size": 120000,
+    "stage": "Evaluation",
+    "days_since_activity": 7,
+    "risk_level": "medium",
+    "next_step_defined": true
+  }
+]
